@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="320" height="240">
+  <rect width="320" height="240" rx="24" fill="#fff4e0"/>
+  <!-- steam -->
+  <path d="M120 70 q-12 -18 0 -36 q12 -18 0 -30" stroke="#d8c8b0" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M160 64 q-12 -18 0 -36 q12 -18 0 -30" stroke="#d8c8b0" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M200 70 q-12 -18 0 -36 q12 -18 0 -30" stroke="#d8c8b0" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <!-- chopsticks -->
+  <line x1="190" y1="40" x2="290" y2="140" stroke="#8b5a2b" stroke-width="8" stroke-linecap="round"/>
+  <line x1="210" y1="30" x2="300" y2="128" stroke="#a0522d" stroke-width="8" stroke-linecap="round"/>
+  <!-- broth -->
+  <ellipse cx="160" cy="120" rx="110" ry="26" fill="#f2b84b"/>
+  <!-- noodles -->
+  <path d="M80 118 q20 -14 40 0 t40 0 t40 0 t40 0" stroke="#fff1b8" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <path d="M90 128 q20 -12 40 0 t40 0 t40 0 t30 0" stroke="#fff1b8" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <!-- egg -->
+  <ellipse cx="120" cy="112" rx="18" ry="11" fill="#ffffff"/>
+  <circle cx="120" cy="112" r="7" fill="#f7a400"/>
+  <!-- green onion -->
+  <circle cx="190" cy="110" r="4" fill="#5cb85c"/><circle cx="202" cy="116" r="4" fill="#5cb85c"/><circle cx="178" cy="122" r="4" fill="#5cb85c"/>
+  <!-- bowl -->
+  <path d="M50 120 h220 a110 90 0 0 1 -220 0 z" fill="#d9534f"/>
+  <path d="M70 150 h180" stroke="#ffffff" stroke-width="4" opacity="0.6"/>
+  <rect x="125" y="205" width="70" height="12" rx="6" fill="#b52b27"/>
+  <!-- face -->
+  <circle cx="135" cy="165" r="5" fill="#3b1f1f"/><circle cx="185" cy="165" r="5" fill="#3b1f1f"/>
+  <path d="M148 176 q12 10 24 0" stroke="#3b1f1f" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <circle cx="120" cy="178" r="7" fill="#ff8a80" opacity="0.7"/><circle cx="200" cy="178" r="7" fill="#ff8a80" opacity="0.7"/>
+</svg>
